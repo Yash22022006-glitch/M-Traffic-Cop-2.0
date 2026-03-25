@@ -78,18 +78,6 @@ This system supports:
 
 ---
 
-## 🏗 System Architecture
-The system consists of:
-- Mobile Application (Android)
-- AI Detection Engine
-- Backend Server
-- Database
-- Admin Web Dashboard
-- Public Traffic Dashboard
-- Emergency Services Integration
-- CCTV Integration
-- Analytics Engine
-
 Workflow:
 1. Camera or CCTV captures traffic video
 2. AI detects violation or accident
@@ -102,72 +90,6 @@ Workflow:
 
 ---
 
-## 🗄 Database Entities
-- Users
-- Police
-- Admin
-- Cases
-- AccidentEvents
-- EmergencyContacts
-- Notifications
-- Services (Hospitals, Police Stations, etc.)
-- AnalyticsData
-- InsuranceLegalExports
-- CCTVSources
-
----
-
-## 🛠 Technology Stack
-### Mobile
-- Android (Kotlin)
-- CameraX API
-- GPS Location Services
-
-### AI / Computer Vision
-- YOLO Object Detection
-- TensorFlow Lite
-- OpenCV
-- Number Plate Recognition (OCR)
-
-### Backend
-- Node.js / FastAPI
-- REST APIs
-
-### Database
-- MySQL / MongoDB
-
-### Dashboard
-- React.js / Web Dashboard
-- Heatmap & Analytics
-
-### Other
-- Firebase Notifications
-- Google Maps / OpenStreetMap
-- PDF Report Generation
-
----
-
-## 📊 Analytics Features
-- Violation Heatmap
-- Accident Heatmap
-- Time-based Graphs
-- Location-based Graphs
-- Officer Activity Graphs
-- Violation Trends
-- Emergency Response Statistics
-- Road Safety Scores
-
----
-
-## 💼 Business Model
-- Government licensing (Traffic Departments)
-- Insurance companies (Digital evidence reports)
-- Legal firms (Case documentation)
-- Smart city analytics dashboard subscription
-- Data API for research and planning
-
----
-
 ## 🎯 Project Goal
 To create a unified, community-powered platform for traffic enforcement, accident detection, emergency response, and road safety analytics using mobile devices and artificial intelligence, reducing infrastructure cost and improving road safety and emergency response time.
 
@@ -176,27 +98,6 @@ To create a unified, community-powered platform for traffic enforcement, acciden
 ## 🚀 Vision
 **Turn any smartphone into a community-powered, AI-driven traffic enforcement, accident detection, and emergency response system.**
 
----
-
-## 📌 Future Enhancements
-- Predictive accident risk zones
-- Traffic congestion prediction
-- Integration with traffic signals
-- Automatic challan system
-- Multi-language support
-- Government database integration
-- Smart city integration
-- Driver behavior scoring system
-
----
-
-## 👨‍💻 Project Status
-Prototype / MVP Development Stage
-
----
-
-## 📄 License
-This project is intended for research, smart city development, and road safety innovation.
 
 
 
